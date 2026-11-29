@@ -1,51 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-      "title": "ChatGPT\u2019s new Wallet lets AI agents shop and check out for you",
-      "sent_at": "2026-11-13T20:19:30.217095+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-      "title": "AI agent startup LangChain hits $3B valuation",
-      "sent_at": "2026-11-13T20:19:30.217095+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "sent_at": "2026-11-13T20:19:30.217095+00:00"
-    },
-    {
-      "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "sent_at": "2026-11-14T18:38:39.190002+00:00"
-    },
-    {
-      "link": "https://huggingface.co/blog/allenai/xybench",
-      "title": "XYBench: Helping with the problem behind the question",
-      "sent_at": "2026-11-14T18:38:39.190002+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-      "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-      "sent_at": "2026-11-14T18:38:39.190002+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-      "title": "Where was Nvidia\u2019s security team?",
-      "sent_at": "2026-11-15T19:14:16.203900+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-      "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-      "sent_at": "2026-11-15T19:14:16.203900+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-      "title": "Asian governments react to Nvidia CEO Jensen Huang\u2019s exit",
-      "sent_at": "2026-11-15T19:14:16.203900+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
       "title": "California state AG sues OpenAI over rogue agent incidents",
       "sent_at": "2026-11-16T22:44:08.114771+00:00"
@@ -194,6 +149,21 @@
       "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
       "sent_at": "2026-11-26T22:07:03.122557+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "sent_at": "2026-11-29T21:08:53.794202+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "sent_at": "2026-11-29T21:08:53.794202+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "sent_at": "2026-11-29T21:08:53.794202+00:00"
     }
   ]
 }
