@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "sent_at": "2026-11-16T22:44:08.114771+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
-      "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-      "sent_at": "2026-11-16T22:44:08.114771+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-vulnerable-networks-in-under-three-hours/",
-      "title": "FBI says Artex AI open source hacking tool used to breach networks in \u2018under three hours\u2019",
-      "sent_at": "2026-11-16T22:44:08.114771+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
       "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
       "sent_at": "2026-11-17T21:30:01.887574+00:00"
@@ -164,6 +149,21 @@
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
       "sent_at": "2026-11-29T21:08:53.794202+00:00"
+    },
+    {
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "sent_at": "2026-12-01T03:32:45.648655+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+      "sent_at": "2026-12-01T03:32:45.648655+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "sent_at": "2026-12-01T03:32:45.648655+00:00"
     }
   ]
 }
