@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-      "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
-      "sent_at": "2026-11-17T21:30:01.887574+00:00"
-    },
-    {
-      "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "sent_at": "2026-11-17T21:30:01.887574+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-      "title": "Model ML raises $250M to automate investment banking grunt work",
-      "sent_at": "2026-11-17T21:30:01.887574+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
       "title": "Meta\u2019s AI agent Muse is mixing up conversations and could be exposing private data, report says",
       "sent_at": "2026-11-19T21:10:48.133932+00:00"
@@ -164,6 +149,21 @@
       "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
       "sent_at": "2026-12-01T03:32:45.648655+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
+      "sent_at": "2026-12-02T11:34:16.756290+00:00"
+    },
+    {
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "sent_at": "2026-12-02T11:34:16.756290+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "sent_at": "2026-12-02T11:34:16.756290+00:00"
     }
   ]
 }
