@@ -164,6 +164,21 @@
       "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "sent_at": "2026-12-02T11:34:16.756290+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "sent_at": "2026-12-03T15:36:42.635982+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "sent_at": "2026-12-03T15:36:42.635982+00:00"
+    },
+    {
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "sent_at": "2026-12-03T15:36:42.635982+00:00"
     }
   ]
 }
