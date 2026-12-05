@@ -1,51 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-      "title": "Meta\u2019s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-      "sent_at": "2026-11-19T21:10:48.133932+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-price/",
-      "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-      "sent_at": "2026-11-19T21:10:48.133932+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-      "title": "Google gives Gemini the ability to use your Mac for you",
-      "sent_at": "2026-11-19T21:10:48.133932+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "title": "AI claimed a solution to the 167-year-old Riemann Hypothesis \u2014 and a human did, too",
-      "sent_at": "2026-11-20T20:56:07.093748+00:00"
-    },
-    {
-      "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "sent_at": "2026-11-20T20:56:07.093748+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-      "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "sent_at": "2026-11-20T20:56:07.093748+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "sent_at": "2026-11-21T19:56:00.581901+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "sent_at": "2026-11-21T19:56:00.581901+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "sent_at": "2026-11-21T19:56:00.581901+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
       "title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
       "sent_at": "2026-11-22T20:08:26.735892+00:00"
@@ -179,6 +134,21 @@
       "link": "https://huggingface.co/blog/allenai/molmoweb2",
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "sent_at": "2026-12-03T15:36:42.635982+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "sent_at": "2026-12-05T21:08:02.353858+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovered-at-50b/",
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "sent_at": "2026-12-05T21:08:02.353858+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "sent_at": "2026-12-05T21:08:02.353858+00:00"
     }
   ]
 }
