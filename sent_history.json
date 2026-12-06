@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
-      "sent_at": "2026-11-22T20:08:26.735892+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-      "title": "Why data centers are at the center of the Big Tech backlash",
-      "sent_at": "2026-11-22T20:08:26.735892+00:00"
-    },
-    {
-      "link": "https://openai.com/index/perplexity-and-intelligence/",
-      "title": "Perplexity and Intelligence",
-      "sent_at": "2026-11-22T20:08:26.735892+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepare-to-sell-trainium-chips/",
       "title": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
       "sent_at": "2026-11-24T00:35:23.595182+00:00"
@@ -149,6 +134,21 @@
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
       "sent_at": "2026-12-05T21:08:02.353858+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "sent_at": "2026-12-06T21:05:03.854442+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "sent_at": "2026-12-06T21:05:03.854442+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "title": "Jensen Huang does not recall",
+      "sent_at": "2026-12-06T21:05:03.854442+00:00"
     }
   ]
 }
