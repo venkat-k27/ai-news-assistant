@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepare-to-sell-trainium-chips/",
-      "title": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "sent_at": "2026-11-24T00:35:23.595182+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "sent_at": "2026-11-24T00:35:23.595182+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "title": "Google Search\u2019s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "sent_at": "2026-11-24T00:35:23.595182+00:00"
-    },
-    {
       "link": "https://arstechnica.com/security/2026/11/arstechnica/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "sent_at": "2026-11-24T22:54:27.864322+00:00"
@@ -149,6 +134,21 @@
       "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "title": "Jensen Huang does not recall",
       "sent_at": "2026-12-06T21:05:03.854442+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "sent_at": "2026-12-08T02:47:00.183978+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "sent_at": "2026-12-08T02:47:00.183978+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "sent_at": "2026-12-08T02:47:00.183978+00:00"
     }
   ]
 }
