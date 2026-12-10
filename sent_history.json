@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "sent_at": "2026-11-25T22:08:22.547100+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "title": "State AGs fight Character.AI\u2019s plan to auction off users\u2019 private chats",
-      "sent_at": "2026-11-25T22:08:22.547100+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "title": "Even the best AI agents struggle with everyday life",
-      "sent_at": "2026-11-25T22:08:22.547100+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "sent_at": "2026-11-26T22:07:03.122557+00:00"
@@ -149,6 +134,21 @@
       "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
       "sent_at": "2026-12-08T23:54:31.885642+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "sent_at": "2026-12-10T03:56:24.272898+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-your-colleagues-find-artifacts/",
+      "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+      "sent_at": "2026-12-10T03:56:24.272898+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "sent_at": "2026-12-10T03:56:24.272898+00:00"
     }
   ]
 }
