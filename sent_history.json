@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "sent_at": "2026-11-26T22:07:03.122557+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "sent_at": "2026-11-26T22:07:03.122557+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-      "sent_at": "2026-11-26T22:07:03.122557+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "sent_at": "2026-11-29T21:08:53.794202+00:00"
@@ -149,6 +134,21 @@
       "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "sent_at": "2026-12-10T03:56:24.272898+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "title": "Conduct hits $1.35B valuation betting on what AI coding tools miss",
+      "sent_at": "2026-12-11T06:23:51.847949+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+      "sent_at": "2026-12-11T06:23:51.847949+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "sent_at": "2026-12-11T06:23:51.847949+00:00"
     }
   ]
 }
