@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "sent_at": "2026-11-29T21:08:53.794202+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-      "sent_at": "2026-11-29T21:08:53.794202+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-      "sent_at": "2026-11-29T21:08:53.794202+00:00"
-    },
-    {
       "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "sent_at": "2026-12-01T03:32:45.648655+00:00"
@@ -179,6 +164,21 @@
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "title": "Google may have paused its work with data labeling startup Mercor",
       "sent_at": "2026-12-13T05:02:06.117769+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "sent_at": "2026-12-14T04:08:01.730731+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "sent_at": "2026-12-14T04:08:01.730731+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "sent_at": "2026-12-14T04:08:01.730731+00:00"
     }
   ]
 }
