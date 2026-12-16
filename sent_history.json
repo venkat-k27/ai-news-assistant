@@ -1,21 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
-      "sent_at": "2026-12-02T11:34:16.756290+00:00"
-    },
-    {
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "sent_at": "2026-12-02T11:34:16.756290+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "sent_at": "2026-12-02T11:34:16.756290+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "sent_at": "2026-12-03T15:36:42.635982+00:00"
@@ -194,6 +179,21 @@
       "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
       "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
       "sent_at": "2026-12-16T06:19:42.834728+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "sent_at": "2026-12-16T21:30:31.805978+00:00"
+    },
+    {
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "sent_at": "2026-12-16T21:30:31.805978+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "title": "NVIDIA is latest to challenge Jev with its first open weight decision model",
+      "sent_at": "2026-12-16T21:30:31.805978+00:00"
     }
   ]
 }
