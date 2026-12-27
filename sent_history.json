@@ -1,51 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "title": "Conduct hits $1.35B valuation betting on what AI coding tools miss",
-      "sent_at": "2026-12-11T06:23:51.847949+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
-      "sent_at": "2026-12-11T06:23:51.847949+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "sent_at": "2026-12-11T06:23:51.847949+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "sent_at": "2026-12-12T06:21:10.580671+00:00"
-    },
-    {
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT\u20116.3 Astra",
-      "sent_at": "2026-12-12T06:21:10.580671+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/index",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "sent_at": "2026-12-12T06:21:10.580671+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "sent_at": "2026-12-13T05:02:06.117769+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/--",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "sent_at": "2026-12-13T05:02:06.117769+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "sent_at": "2026-12-13T05:02:06.117769+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "title": "Claude users\u2019 biggest request is AI safety",
       "sent_at": "2026-12-14T04:08:01.730731+00:00"
@@ -224,6 +179,21 @@
       "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "sent_at": "2026-12-24T19:23:14.151740+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "sent_at": "2026-12-27T18:20:29.323717+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "sent_at": "2026-12-27T18:20:29.323717+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "sent_at": "2026-12-27T18:20:29.323717+00:00"
     }
   ]
 }
