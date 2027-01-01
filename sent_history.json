@@ -1,36 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "sent_at": "2026-12-17T18:12:48.146077+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "sent_at": "2026-12-17T18:12:48.146077+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "title": "Meta\u2019s Muse wants to be the voice of your app",
-      "sent_at": "2026-12-17T18:12:48.146077+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
-      "sent_at": "2026-12-18T17:58:38.138094+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-      "sent_at": "2026-12-18T17:58:38.138094+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "sent_at": "2026-12-18T17:58:38.138094+00:00"
-    },
-    {
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "title": "OpenAI adds live video chat to ChatGPT",
       "sent_at": "2026-12-19T17:27:28.568553+00:00"
@@ -179,6 +149,21 @@
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "sent_at": "2026-12-30T23:39:21.717415+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "title": "AI is coming up with math that even experts find strange",
+      "sent_at": "2027-01-01T20:40:03.693601+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "sent_at": "2027-01-01T20:40:03.693601+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "sent_at": "2027-01-01T20:40:03.693601+00:00"
     }
   ]
 }
